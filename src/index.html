@@ -1,0 +1,47 @@
+<!--
+File: index.html
+Author: Tóth Gergely
+Copyright: 2026, Tóth Gergely
+Group: Szoft I/N
+Date: 2026-03-25
+Github: https://github.com/togethHUN/
+Licenc: GNU GPL
+-->
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testtömegindex kalkulátor</title>
+  <link rel="stylesheet" href="bootstrap.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Testtömegindex kalkulátor</h1>
+    <h6>Készítette: Tóth Gergely (Szoft/I/N)</h6>
+
+    <form id="bodyIndexForm">
+      <div>
+        <label for="mass" class="form-label">Testtömeg (kg)</label>
+        <input type="number" id="mass" class="form-control" required />
+      </div>
+
+      <div>
+        <label for="height" class="form-label">Magasság (méterben, tizedes ponttal tagolva)</label>
+        <input type="number" step="0.01" id="height" class="form-control" required />
+      </div>
+
+      <div>
+        <button type="submit" class="btn btn-primary mt-2">Számít</button>
+      </div>
+
+      <div id="result" class="mt-3 fw-bold"></div>
+    </form>
+  </div>
+
+  <script src="bootstrap.js"></script>
+  <script src="app.js" type="module"></script>  
+</body>
+</html>
